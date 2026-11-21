@@ -5,6 +5,7 @@ let package = Package(
     name: "pdfvision",
     platforms: [
         .macOS(.v14),
+        .iOS(.v18),
     ],
     products: [
         .library(name: "PDFMarkdown", targets: ["PDFMarkdown"]),
